@@ -1,0 +1,1163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1418</width>
+    <height>800</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>1418</width>
+    <height>605</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>1418</width>
+    <height>800</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QPushButton" name="get_gmail_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>130</y>
+      <width>171</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 16px;
+	border: 1px solid #d3d3d3;
+	border-radius: 22px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Входящие</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_drafts_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>310</y>
+      <width>171</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 16px;
+	border: 1px solid #d3d3d3;
+	border-radius: 22px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Черновики</string>
+    </property>
+   </widget>
+   <widget class="QListWidget" name="email_widgets_listWidget">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>170</y>
+      <width>1161</width>
+      <height>531</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>10</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="mouseTracking">
+     <bool>false</bool>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QListWidget {
+	color:#999999; 
+	border-radius: 15px;
+    background-color: #ffffff;
+    border: 1px solid #d3d3d3;
+	padding: 10px;
+}
+
+QListWidget::item {
+    background-color: #ffffff;
+	border: 1px solid #d3d3d3;
+	border-radius: 15px;
+    padding: 10px;
+}
+
+QListWidget::item:hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QListWidget::item:selected {
+    background-color: #e1edff;
+	border: 1px solid #f3f3f3;
+    color: #ffffff;
+	border-radius: 15px;
+}
+
+
+QScrollBar:vertical {
+    width: 10px;
+    border: 1px solid #ffffff;
+    background: #ffffff;
+}
+
+QScrollBar:vertical:hover {
+    background: #e0e0e0;
+    border: 1px solid #c0c0c0;
+    width: 10px;
+}
+
+QScrollBar::handle:vertical {
+    background: #c0c0c0;
+    min-height: 60px;
+	margin: 0px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="start_sending_window_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>20</y>
+      <width>201</width>
+      <height>91</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color: #999999;
+	text-align: center;
+	font-size: 22px;
+    border: 1px solid #d3d3d3;
+	border-radius: 30px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Написать</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="show_previous_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>1300</x>
+      <y>120</y>
+      <width>51</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color: #999999;
+	text-align: center;
+	font-size: 22px;
+    border: 1px solid #d3d3d3;
+	border-radius: 10px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="show_next_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>1360</x>
+      <y>120</y>
+      <width>51</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color: #999999;
+	text-align: center;
+	font-size: 22px;
+    border: 1px solid #d3d3d3;
+	border-radius: 10px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_uncategorized_messages_pushButton">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>50</y>
+      <width>271</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 18px;
+	border: 1px solid #d3d3d3;
+	border-radius: 22px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Несортированные</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_personal_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>480</x>
+      <y>50</y>
+      <width>221</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 17px;
+	border: 1px solid #d3d3d3;
+	border-radius: 20px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Персональное</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_updates_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>660</x>
+      <y>60</y>
+      <width>211</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 16px;
+	border: 1px solid #d3d3d3;
+	border-radius: 20px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Оповещения</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_social_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>830</x>
+      <y>60</y>
+      <width>171</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 15px;
+	border: 1px solid #d3d3d3;
+	border-radius: 20px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Соцсети</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_forums_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>960</x>
+      <y>60</y>
+      <width>161</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 15px;
+	border: 1px solid #d3d3d3;
+	border-radius: 20px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Форумы</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_promotions_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>1090</x>
+      <y>60</y>
+      <width>171</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 15px;
+	border: 1px solid #d3d3d3;
+	border-radius: 20px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Промоакции</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="step_count_and_all_items_label">
+    <property name="geometry">
+     <rect>
+      <x>1300</x>
+      <y>90</y>
+      <width>111</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>10</pointsize>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="text">
+     <string>1-50 из 153</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="comboBox">
+    <property name="geometry">
+     <rect>
+      <x>250</x>
+      <y>120</y>
+      <width>161</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>12</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QComboBox {
+	color:#999999; 
+	border-radius: 10px;
+    background-color: #ffffff;
+    border: 1px solid #d3d3d3;
+    padding: 5px;
+}
+
+QComboBox::hover {
+    background-color: #eff6ff;
+    color:#999999;
+}
+
+QComboBox QAbstractItemView {
+    color:#999999;
+    background-color: #ffffff;
+	font-size: 14px;
+	border: 1px solid #d3d3d3;
+	outline: None;
+}
+
+QComboBox QAbstractItemView::item:selected {
+    background-color: #eff6ff;
+    color: #999999;
+    border: 1px solid #d3d3d3;
+}
+
+QComboBox QAbstractItemView::item::hover {
+    background-color: #cde7ff;
+ 	color:#999999;
+    border: 1px solid #d3d3d3;
+}</string>
+    </property>
+    <item>
+     <property name="text">
+      <string>Все</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Ни одного</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Прочитанные</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Непрочитанные</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Помеченные</string>
+     </property>
+    </item>
+    <item>
+     <property name="text">
+      <string>Без пометок</string>
+     </property>
+    </item>
+   </widget>
+   <widget class="QPushButton" name="send_to_spam_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>430</x>
+      <y>120</y>
+      <width>51</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="toolTip">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; color:#999999;&quot;&gt;В спам!&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color: #999999;
+	text-align: center;
+	font-size: 22px;
+    border: 1px solid #d3d3d3;
+	border-radius: 10px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="delete_to_trash_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>500</x>
+      <y>120</y>
+      <width>51</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="toolTip">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; color:#999999;&quot;&gt;Удалить&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color: #999999;
+	text-align: center;
+	font-size: 22px;
+    border: 1px solid #d3d3d3;
+	border-radius: 10px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="delay_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>640</x>
+      <y>120</y>
+      <width>51</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="toolTip">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; color:#999999;&quot;&gt;Отложить&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color: #999999;
+	text-align: center;
+	font-size: 22px;
+    border: 1px solid #d3d3d3;
+	border-radius: 10px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="mark_as_unread_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>570</x>
+      <y>120</y>
+      <width>51</width>
+      <height>41</height>
+     </rect>
+    </property>
+    <property name="toolTip">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:11pt; color:#999999;&quot;&gt;Отметить как непрочитанное&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color: #999999;
+	text-align: center;
+	font-size: 22px;
+    border: 1px solid #d3d3d3;
+	border-radius: 10px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_starred_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>190</y>
+      <width>171</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 16px;
+	border: 1px solid #d3d3d3;
+	border-radius: 22px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Помеченные</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_delayed_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>250</y>
+      <width>171</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 16px;
+	border: 1px solid #d3d3d3;
+	border-radius: 22px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Отложенные</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_sent_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>390</y>
+      <width>171</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 16px;
+	border: 1px solid #d3d3d3;
+	border-radius: 22px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Отправленные</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_trash_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>650</y>
+      <width>171</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 16px;
+	border: 1px solid #d3d3d3;
+	border-radius: 22px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Корзина</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_spam_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>590</y>
+      <width>171</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 16px;
+	border: 1px solid #d3d3d3;
+	border-radius: 22px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Спам</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_important_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>450</y>
+      <width>171</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 16px;
+	border: 1px solid #d3d3d3;
+	border-radius: 22px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Важные</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_scheduled_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>510</y>
+      <width>171</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color:#999999;
+	text-align: center;
+	font-size: 16px;
+	border: 1px solid #d3d3d3;
+	border-radius: 22px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Запланированные</string>
+    </property>
+   </widget>
+   <zorder>get_uncategorized_messages_pushButton</zorder>
+   <zorder>get_gmail_messages_pushButton</zorder>
+   <zorder>get_drafts_pushButton</zorder>
+   <zorder>email_widgets_listWidget</zorder>
+   <zorder>start_sending_window_pushButton</zorder>
+   <zorder>show_previous_messages_pushButton</zorder>
+   <zorder>show_next_messages_pushButton</zorder>
+   <zorder>get_personal_pushButton</zorder>
+   <zorder>step_count_and_all_items_label</zorder>
+   <zorder>get_updates_pushButton</zorder>
+   <zorder>get_social_pushButton</zorder>
+   <zorder>get_forums_pushButton</zorder>
+   <zorder>get_promotions_pushButton</zorder>
+   <zorder>comboBox</zorder>
+   <zorder>send_to_spam_pushButton</zorder>
+   <zorder>delete_to_trash_pushButton</zorder>
+   <zorder>delay_pushButton</zorder>
+   <zorder>mark_as_unread_pushButton</zorder>
+   <zorder>get_starred_messages_pushButton</zorder>
+   <zorder>get_delayed_messages_pushButton</zorder>
+   <zorder>get_sent_messages_pushButton</zorder>
+   <zorder>get_trash_messages_pushButton</zorder>
+   <zorder>get_spam_messages_pushButton</zorder>
+   <zorder>get_important_messages_pushButton</zorder>
+   <zorder>get_scheduled_messages_pushButton</zorder>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="send_mail_action">
+   <property name="text">
+    <string>Написать</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

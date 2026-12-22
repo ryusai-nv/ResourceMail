@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# IDE
+.vscode/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Google credentials and tokens
+credentials.json
+token.json
+
+# SQLite database
+tasks.db

@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1436</width>
+    <height>784</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QPushButton" name="get_gmail_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>170</y>
+      <width>171</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff; /* Цвет фона кнопки */
+	border: none; /* Убрать границу */
+	color:#999999;  /* Цвет текста кнопки */
+	text-align: center;  /* Выравнивание текста по центру */
+	text-decoration: none;
+	font-size: 18px;  /* Размер текста */
+
+	border-radius: 15px;  /* Скругление углов */
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;  /* Цвет фона при наведении */
+    color: #999999;  /* Цвет текста при наведении */
+}
+
+QPushButton::pressed {
+    background-color: #e1edff;  /* Цвет фона при нажатии кнопки */
+    color: white;  /* Цвет текста при нажатии кнопки */
+}</string>
+    </property>
+    <property name="text">
+     <string>Входящие</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_marked_gmail_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>240</y>
+      <width>171</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff; /* Цвет фона кнопки */
+	border: none; /* Убрать границу */
+	color: #999999;  /* Цвет текста кнопки */
+	text-align: center;  /* Выравнивание текста по центру */
+	text-decoration: none;
+	font-size: 18px;  /* Размер текста */
+
+	border-radius: 15px;  /* Скругление углов */
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;  /* Цвет фона при наведении */
+    color:#999999;  /* Цвет текста при наведении */
+}
+
+QPushButton::pressed {
+    background-color: #e1edff;  /* Цвет фона при нажатии кнопки */
+    color: white;  /* Цвет текста при нажатии кнопки */
+}</string>
+    </property>
+    <property name="text">
+     <string>Помеченные</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_delayed_gmail_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>310</y>
+      <width>171</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff; /* Цвет фона кнопки */
+	border: none; /* Убрать границу */
+	color: #999999;  /* Цвет текста кнопки */
+	text-align: center;  /* Выравнивание текста по центру */
+	text-decoration: none;
+	font-size: 18px;  /* Размер текста */
+
+	border-radius: 15px;  /* Скругление углов */
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;  /* Цвет фона при наведении */
+    color:#999999;  /* Цвет текста при наведении */
+}
+
+QPushButton::pressed {
+    background-color: #e1edff;  /* Цвет фона при нажатии кнопки */
+    color: white;  /* Цвет текста при нажатии кнопки */
+}</string>
+    </property>
+    <property name="text">
+     <string>Отложенные</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_gmail_sent_messages_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>590</y>
+      <width>191</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff; /* Цвет фона кнопки */
+	border: none; /* Убрать границу */
+	color: #999999;  /* Цвет текста кнопки */
+	text-align: center;  /* Выравнивание текста по центру */
+	text-decoration: none;
+	font-size: 18px;  /* Размер текста */
+
+	border-radius: 15px;  /* Скругление углов */
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;  /* Цвет фона при наведении */
+    color: #999999;  /* Цвет текста при наведении */
+}
+
+QPushButton::pressed {
+    background-color: #e1edff;  /* Цвет фона при нажатии кнопки */
+    color: white;  /* Цвет текста при нажатии кнопки */
+}</string>
+    </property>
+    <property name="text">
+     <string>Отправленные</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="get_drafts_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>660</y>
+      <width>191</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff; /* Цвет фона кнопки */
+	border: none; /* Убрать границу */
+	color: #999999;  /* Цвет текста кнопки */
+	text-align: center;  /* Выравнивание текста по центру */
+	text-decoration: none;
+	font-size: 18px;  /* Размер текста */
+
+	border-radius: 15px;  /* Скругление углов */
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;  /* Цвет фона при наведении */
+    color: #999999;  /* Цвет текста при наведении */
+}
+
+QPushButton::pressed {
+    background-color: #e1edff;  /* Цвет фона при нажатии кнопки */
+    color: white;  /* Цвет текста при нажатии кнопки */
+}</string>
+    </property>
+    <property name="text">
+     <string>Черновики</string>
+    </property>
+   </widget>
+   <widget class="QListWidget" name="email_widgets_listWidget">
+    <property name="geometry">
+     <rect>
+      <x>240</x>
+      <y>150</y>
+      <width>1161</width>
+      <height>571</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>10</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="mouseTracking">
+     <bool>false</bool>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QListWidget {
+	color:#999999; 
+	border-radius: 15px;  /* Скругление углов */
+    background-color: #ffffff;  /* Цвет фона */
+    border: 1px solid #d3d3d3;  /* Граница */
+    padding: 5px;  /* Отступы вокруг элементов */
+}
+
+QListWidget::item {
+    background-color: #ffffff;  /* Цвет фона элемента списка */
+	border: 1px solid #F3F3F3;  /* Серая обводка для элемента списка */
+	border-radius: 15px;  /* Скругление углов */
+    padding: 10px;  /* Отступы внутри элемента */
+}
+
+QListWidget::item:hover {
+    background-color:#eff6ff;  /* Цвет фона при наведении */
+    color:#999999;  /* Цвет текста при наведении */
+}
+
+QListWidget::item:selected {
+    background-color: #e1edff;  /* Цвет фона выделенного элемента */
+	border: 1px solid #F3F3F3;  /* Цвет фона выделенного элемента */
+    color: #ffffff;  /* Цвет текста выделенного элемента */
+	border-radius: 15px;  /* Скругление углов */
+}
+
+
+QScrollBar:vertical {
+    width: 10px; /* ширина ползунка */
+    border: 1px solid #ffffff; /* граница */
+    background: #ffffff; /* фон */
+}
+
+QScrollBar:vertical:hover {
+    background: #e0e0e0; /* Цвет фона при наведении */
+    border: 1px solid #c0c0c0; /* Граница при наведении */
+    width: 10px; /* Ширина полосы прокрутки */
+}
+
+QScrollBar::handle:vertical {
+    background: #c0c0c0; /* цвет ползунка */
+    min-height: 60px; /* минимальная высота ползунка */
+	margin: 0px; /* Убираем отступы вокруг ползунка */	
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0; /* удаляем стрелки */
+}</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="start_sending_window_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>20</y>
+      <width>211</width>
+      <height>121</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+      <underline>false</underline>
+      <strikeout>false</strikeout>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff; /* Цвет фона кнопки */
+	border: none; /* Убрать границу */
+	color: #999999;  /* Цвет текста кнопки */
+	text-align: center;  /* Выравнивание текста по центру */
+	text-decoration: none;
+	font-size: 22px;  /* Размер текста */
+
+	border-radius: 15px;  /* Скругление углов */
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;  /* Цвет фона при наведении */
+    color: #999999;  /* Цвет текста при наведении */
+}
+
+QPushButton::pressed {
+    background-color: #e1edff;  /* Цвет фона при нажатии кнопки */
+    color: white;  /* Цвет текста при нажатии кнопки */
+}</string>
+    </property>
+    <property name="text">
+     <string>Написать</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1436</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuFunctions">
+    <property name="title">
+     <string>Functions</string>
+    </property>
+   </widget>
+   <addaction name="menuFunctions"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="send_mail_action">
+   <property name="text">
+    <string>Написать</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

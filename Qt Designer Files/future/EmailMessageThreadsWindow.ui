@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Email_Message_Threads_window</class>
+ <widget class="QWidget" name="Email_Message_Threads_window">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1181</width>
+    <height>691</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string/>
+  </property>
+  <widget class="QListWidget" name="email_widgets_listWidget">
+   <property name="geometry">
+    <rect>
+     <x>10</x>
+     <y>10</y>
+     <width>1161</width>
+     <height>671</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <family>Arial</family>
+     <pointsize>10</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="mouseTracking">
+    <bool>false</bool>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QListWidget {
+	color:#999999; 
+	border-radius: 15px;
+    background-color: #ffffff;
+    border: 1px solid #d3d3d3;
+	padding: 10px;
+}
+
+QListWidget::item {
+    background-color: #ffffff;
+	border: 1px solid #d3d3d3;
+	border-radius: 15px;
+    padding: 10px;
+}
+
+QListWidget::item:hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QListWidget::item:selected {
+    background-color: #e1edff;
+	border: 1px solid #f3f3f3;
+    color: #ffffff;
+	border-radius: 15px;
+}
+
+
+QScrollBar:vertical {
+    width: 10px;
+    border: 1px solid #ffffff;
+    background: #ffffff;
+}
+
+QScrollBar:vertical:hover {
+    background: #e0e0e0;
+    border: 1px solid #c0c0c0;
+    width: 10px;
+}
+
+QScrollBar::handle:vertical {
+    background: #c0c0c0;
+    min-height: 60px;
+	margin: 0px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}</string>
+   </property>
+   <property name="selectionMode">
+    <enum>QAbstractItemView::MultiSelection</enum>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

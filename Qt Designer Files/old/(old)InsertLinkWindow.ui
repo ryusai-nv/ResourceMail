@@ -1,0 +1,690 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Insert_Link_window</class>
+ <widget class="QWidget" name="Insert_Link_window">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>860</width>
+    <height>420</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>767</width>
+    <height>326</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>7670</width>
+    <height>3260</height>
+   </size>
+  </property>
+  <property name="palette">
+   <palette>
+    <active/>
+    <inactive/>
+    <disabled/>
+   </palette>
+  </property>
+  <property name="windowTitle">
+   <string/>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <widget class="QFrame" name="frame">
+   <property name="geometry">
+    <rect>
+     <x>50</x>
+     <y>40</y>
+     <width>761</width>
+     <height>321</height>
+    </rect>
+   </property>
+   <property name="palette">
+    <palette>
+     <active>
+      <colorrole role="Button">
+       <brush brushstyle="SolidPattern">
+        <color alpha="255">
+         <red>243</red>
+         <green>243</green>
+         <blue>243</blue>
+        </color>
+       </brush>
+      </colorrole>
+      <colorrole role="Base">
+       <brush brushstyle="SolidPattern">
+        <color alpha="255">
+         <red>243</red>
+         <green>243</green>
+         <blue>243</blue>
+        </color>
+       </brush>
+      </colorrole>
+      <colorrole role="Window">
+       <brush brushstyle="SolidPattern">
+        <color alpha="255">
+         <red>243</red>
+         <green>243</green>
+         <blue>243</blue>
+        </color>
+       </brush>
+      </colorrole>
+     </active>
+     <inactive>
+      <colorrole role="Button">
+       <brush brushstyle="SolidPattern">
+        <color alpha="255">
+         <red>243</red>
+         <green>243</green>
+         <blue>243</blue>
+        </color>
+       </brush>
+      </colorrole>
+      <colorrole role="Base">
+       <brush brushstyle="SolidPattern">
+        <color alpha="255">
+         <red>243</red>
+         <green>243</green>
+         <blue>243</blue>
+        </color>
+       </brush>
+      </colorrole>
+      <colorrole role="Window">
+       <brush brushstyle="SolidPattern">
+        <color alpha="255">
+         <red>243</red>
+         <green>243</green>
+         <blue>243</blue>
+        </color>
+       </brush>
+      </colorrole>
+     </inactive>
+     <disabled>
+      <colorrole role="Button">
+       <brush brushstyle="SolidPattern">
+        <color alpha="255">
+         <red>243</red>
+         <green>243</green>
+         <blue>243</blue>
+        </color>
+       </brush>
+      </colorrole>
+      <colorrole role="Base">
+       <brush brushstyle="SolidPattern">
+        <color alpha="255">
+         <red>243</red>
+         <green>243</green>
+         <blue>243</blue>
+        </color>
+       </brush>
+      </colorrole>
+      <colorrole role="Window">
+       <brush brushstyle="SolidPattern">
+        <color alpha="255">
+         <red>243</red>
+         <green>243</green>
+         <blue>243</blue>
+        </color>
+       </brush>
+      </colorrole>
+     </disabled>
+    </palette>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QFrame {
+	border: 1px solid rgba(211, 211, 211, 1);
+	border-radius: 15px;
+	background-color: #f3f3f3;
+}</string>
+   </property>
+   <property name="frameShape">
+    <enum>QFrame::StyledPanel</enum>
+   </property>
+   <property name="frameShadow">
+    <enum>QFrame::Raised</enum>
+   </property>
+   <widget class="QPushButton" name="cancel_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>640</x>
+      <y>270</y>
+      <width>101</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color: #999999;
+	text-align: center;
+	font-size: 14px;
+    border: 1px solid #d3d3d3;
+	border-radius: 15px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Отмена</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="what_url_is_in_link_lbl">
+    <property name="geometry">
+     <rect>
+      <x>270</x>
+      <y>120</y>
+      <width>481</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>12</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: #999999; border: none;</string>
+    </property>
+    <property name="text">
+     <string>Какой URL должна содержать эта ссылка?</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="display_text_lbl">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>70</y>
+      <width>171</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: #999999;
+border: none;</string>
+    </property>
+    <property name="text">
+     <string>Отображаемый текст:</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="action_confirmation_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>270</y>
+      <width>101</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color: #999999;
+	text-align: center;
+	font-size: 14px;
+    border: 1px solid #d3d3d3;
+	border-radius: 15px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>ОК</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="check_link_pushButton">
+    <property name="geometry">
+     <rect>
+      <x>270</x>
+      <y>200</y>
+      <width>151</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>-1</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton  {
+	background-color: #ffffff;
+	color: #999999;
+	text-align: center;
+	font-size: 14px;
+    border: 1px solid #d3d3d3;
+	border-radius: 15px;
+}
+
+QPushButton::hover {
+    background-color:#eff6ff;
+    color:#999999;
+}
+
+QPushButton::pressed {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}</string>
+    </property>
+    <property name="text">
+     <string>Проверить ссылку</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="display_text_lineEdit">
+    <property name="geometry">
+     <rect>
+      <x>190</x>
+      <y>70</y>
+      <width>561</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+	color:#999999; 
+	border-radius: 10px;
+    background-color: #ffffff;
+    border: 1px solid #d3d3d3;
+    padding: 5px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #000000;
+}</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="url_lineEdit">
+    <property name="geometry">
+     <rect>
+      <x>270</x>
+      <y>160</y>
+      <width>481</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>10</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+	color:#999999; 
+	border-radius: 10px;
+    background-color: #ffffff;
+    border: 1px solid #d3d3d3;
+    padding: 5px;
+}
+
+QLineEdit:focus {
+    border: 1px solid #000000;
+}</string>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="link_to_web_adress_radioButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>160</y>
+      <width>221</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="toolTip">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Сослаться на сайт или файл в Интернете&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+    <property name="whatsThis">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+  color: #999999;
+}
+
+QRadioButton::indicator {
+    width: 15px;
+    height: 15px;
+    border: 1px solid #d3d3d3;
+    border-radius: 8px; 
+    background-color: #ffffff;
+}
+
+QRadioButton::indicator::hover {
+	background-color:#eff6ff;
+}
+
+QRadioButton::indicator:checked {
+    background-color: #9ac2ff;
+    border: 1px solid #32324a;
+}
+
+QRadioButton:checked {
+    color: #3a3a56;
+}
+</string>
+    </property>
+    <property name="text">
+     <string>Веб-адрес</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="main_lbl">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>10</y>
+      <width>211</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>18</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: #999999; border: none;</string>
+    </property>
+    <property name="text">
+     <string>Изменить ссылку</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="drag_all_widgets_lbl">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>761</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="sizePolicy">
+     <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+      <horstretch>0</horstretch>
+      <verstretch>0</verstretch>
+     </sizepolicy>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent;
+border: none;
+opacity: 0;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="google_url_link_lbl">
+    <property name="geometry">
+     <rect>
+      <x>430</x>
+      <y>200</y>
+      <width>271</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: #999999; border: none;</string>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;(Вам может пригодиться &lt;a href=&quot;https://www.google.com/&quot;&gt;&lt;span style=&quot; text-decoration: underline; color:#000000;&quot;&gt;поисковая система&lt;/span&gt;&lt;/a&gt;)&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+    <property name="openExternalLinks">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QRadioButton" name="link_to_mail_adress_radioButton">
+    <property name="geometry">
+     <rect>
+      <x>30</x>
+      <y>200</y>
+      <width>221</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="toolTip">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:10pt;&quot;&gt;Ссылка на адрес электронной почты&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QRadioButton {
+  color: #999999;
+}
+
+QRadioButton::indicator {
+    width: 15px;
+    height: 15px;
+    border: 1px solid #d3d3d3;
+    border-radius: 8px; 
+    background-color: #ffffff;
+}
+
+QRadioButton::indicator::hover {
+	background-color:#eff6ff;
+}
+
+QRadioButton::indicator:checked {
+    background-color: #9ac2ff;
+    color: #3a3a56;
+    border: 1px solid #32324a;
+}
+
+QRadioButton:checked {
+    color: #3a3a56;
+}</string>
+    </property>
+    <property name="text">
+     <string>Адрес электронной почты</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="link_to_lbl">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>120</y>
+      <width>231</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Arial</family>
+      <pointsize>11</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">color: #999999;
+border: none;</string>
+    </property>
+    <property name="text">
+     <string>Ссылка на:</string>
+    </property>
+   </widget>
+   <zorder>cancel_pushButton</zorder>
+   <zorder>what_url_is_in_link_lbl</zorder>
+   <zorder>display_text_lbl</zorder>
+   <zorder>action_confirmation_pushButton</zorder>
+   <zorder>check_link_pushButton</zorder>
+   <zorder>display_text_lineEdit</zorder>
+   <zorder>url_lineEdit</zorder>
+   <zorder>link_to_web_adress_radioButton</zorder>
+   <zorder>google_url_link_lbl</zorder>
+   <zorder>link_to_mail_adress_radioButton</zorder>
+   <zorder>link_to_lbl</zorder>
+   <zorder>main_lbl</zorder>
+   <zorder>drag_all_widgets_lbl</zorder>
+  </widget>
+ </widget>
+ <tabstops>
+  <tabstop>display_text_lineEdit</tabstop>
+  <tabstop>url_lineEdit</tabstop>
+  <tabstop>link_to_web_adress_radioButton</tabstop>
+  <tabstop>link_to_mail_adress_radioButton</tabstop>
+  <tabstop>check_link_pushButton</tabstop>
+  <tabstop>action_confirmation_pushButton</tabstop>
+  <tabstop>cancel_pushButton</tabstop>
+ </tabstops>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>cancel_pushButton</sender>
+   <signal>clicked()</signal>
+   <receiver>Insert_Link_window</receiver>
+   <slot>close()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>700</x>
+     <y>295</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>394</x>
+     <y>169</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>link_to_mail_adress_radioButton</sender>
+   <signal>clicked()</signal>
+   <receiver>check_link_pushButton</receiver>
+   <slot>hide()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>140</x>
+     <y>225</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>345</x>
+     <y>225</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>link_to_web_adress_radioButton</sender>
+   <signal>clicked()</signal>
+   <receiver>check_link_pushButton</receiver>
+   <slot>show()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>140</x>
+     <y>185</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>345</x>
+     <y>225</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>link_to_mail_adress_radioButton</sender>
+   <signal>clicked()</signal>
+   <receiver>google_url_link_lbl</receiver>
+   <slot>hide()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>140</x>
+     <y>225</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>565</x>
+     <y>225</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>link_to_web_adress_radioButton</sender>
+   <signal>clicked()</signal>
+   <receiver>google_url_link_lbl</receiver>
+   <slot>show()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>140</x>
+     <y>185</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>565</x>
+     <y>225</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
+</ui>
